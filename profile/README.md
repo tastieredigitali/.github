@@ -52,6 +52,26 @@ Nasconde nomi, codici fiscali, IBAN e altri dati personali prima di dare un docu
 
 <br>
 
+<h2 align="center">🌐 In cloud</h2>
+<p align="center">Dal browser, su telefono, tablet e computer. Lo installiamo e lo teniamo aggiornato noi.</p>
+
+<table align="center">
+<tr>
+<td align="center" width="33%" valign="top">
+<br>
+<a href="https://github.com/tastieredigitali/TD-Quadra-Cloud"><img src="https://github.com/tastieredigitali/.github/raw/main/profile/icons/td-quadra.png" width="72" alt="TD Quadra"></a>
+<h3><a href="https://github.com/tastieredigitali/TD-Quadra-Cloud">TD Quadra</a></h3>
+Il gestionale per chi manda operatori a lavorare nelle strutture: preventivi firmati online, turni, timbrature, presenze, report e fatture.
+<br><br>
+<img src="https://img.shields.io/badge/Web-0E5A63?style=flat-square&logo=googlechrome&logoColor=white" alt="Web">
+<img src="https://img.shields.io/badge/telefono_e_tablet-FFC21F?style=flat-square" alt="Telefono e tablet">
+<br><br>
+</td>
+</tr>
+</table>
+
+<br>
+
 <h2 align="center">☁️ Self-hosted</h2>
 <p align="center">Da installare sul proprio server, con Docker.</p>
 
